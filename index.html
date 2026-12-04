@@ -59,7 +59,7 @@
     <h1>How well do ACT and Diffusion Policy work with people?</h1>
     <p class="authors">Amanuel Ergogo, Grant Henderson, Miguel Mateo Osorio Vela, Vidhi Mudaliar, Zhao Han</p>
     <p class="affil"><a href="https://therarelab.com">RARE Lab</a>, University of South Florida</p>
-    <p class="dek">Thirty-two participants packed medication orders alongside the same robot arm. Each person attempted three orders with a human operating the arm remotely, three with ACT and three with Diffusion Policy. That gave us 288 trials.</p>
+    <p class="dek">In a collaborative medication kitting task, 32 participants worked alongside the same robot arm. Another participant teleoperated the arm in the Human–Human condition. ACT and Diffusion Policy controlled it in the Human–ACT and Human–Diffusion conditions, respectively. Each participant attempted three trials per condition, for 288 trials in total.</p>
     <div class="hero-actions">
       <a class="button primary" href="paper.pdf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper (PDF)</a>
       <a class="button" href="https://github.com/TheRARELab/robot-learning-error-analysis"><svg aria-hidden="true" viewBox="0 0 16 16"><path fill="currentColor" stroke="none" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Code</a>
@@ -79,14 +79,13 @@
       <div class="wrap">
         <div class="results">
           <div>
-            <h2>What we expected</h2>
-            <p>ACT and Diffusion Policy are usually tested on tasks a robot performs alone. Packing an order together adds a coordination problem. If both partners reach for the same bottle, they may duplicate work or get in each other’s way.</p>
+            <h2>What we hypothesized</h2>
+            <p>ACT and Diffusion Policy are often evaluated on autonomous manipulation tasks and rarely on tasks that require coordination with a person. We therefore predicted that participants would perform worse with either policy than with a human partner controlling the same arm.</p>
           </div>
           <div>
-            <p>We expected both ACT and Diffusion Policy to perform worse than a human operator on three measures.</p>
-            <p><strong>H1 · Lower success rates.</strong> A smaller proportion of orders would be packed and delivered correctly.</p>
-            <p><strong>H2 · More safety conflicts.</strong> We counted simultaneous reaches for the same spot in a tray or unintended contact with the arm.</p>
-            <p><strong>H3 · Longer completion times.</strong> Successful orders would take longer on average, from announcement to delivery.</p>
+            <p><strong>H1 · Lower effectiveness.</strong> Participants would successfully complete a smaller percentage of trials with either policy.</p>
+            <p><strong>H2 · Less safe.</strong> The rate of safety violations from simultaneous, conflicting use of the shared workspace would be higher with either policy.</p>
+            <p><strong>H3 · Lower efficiency.</strong> Participants would take longer to complete the task with either policy.</p>
           </div>
         </div>
       </div>
@@ -95,22 +94,23 @@
     <div class="split visual-row">
       <figure class="card figure-card"><img src="assets/success-rate.png" width="750" height="600" loading="lazy" alt="Bar chart of mean collaboration success rate: Human-Human 0.99, Human-ACT 0.81, Human-Diffusion 0.75, with Bayes factors of 549 (ACT vs. Human-Human) and 4,629 (Diffusion vs. Human-Human)." /><figcaption class="caption">Error bars show 95% confidence intervals.</figcaption></figure>
       <div class="finding-copy">
-        <h3>H1 supported. Success rates fell with both policies.</h3>
-        <p>Participants completed 99% of orders with a human operator, 81% with ACT and 75% with Diffusion Policy.</p>
-        <p>We counted an order as successful if the sealed box contained every prescribed item and reached the designated delivery area.</p>
+        <h3>Effectiveness (H1 supported)</h3>
+        <p>A trial was successful if the box contained all prescribed items, was sealed and reached the designated delivery area.</p>
+        <p>Success was higher in Human–Human (99%) than in Human–ACT (81%) or Human–Diffusion (75%). Evidence for a difference between the two policies was weak (BF<sub>10</sub> = 2.80).</p>
       </div>
     </div>
 
     <div class="finding-copy">
-      <h3>H2 inconclusive. Safety conflicts were rare.</h3>
-      <p>Across 96 trials per condition, we observed four conflicts with ACT, three with Diffusion Policy and none with a human operator. The evidence was too weak to determine whether the controller affected the conflict rate (BF<sub>01</sub> = 1.75).</p>
+      <h3>Safety (H2 inconclusive)</h3>
+      <p>Raters recorded a safety conflict when the participant and the robot accessed the same tray location simultaneously or made unintended physical contact.</p>
+      <p>In 96 trials per condition, raters recorded no conflicts in Human–Human, four in Human–ACT and three in Human–Diffusion. The evidence only weakly favored no difference across conditions (BF<sub>01</sub> = 1.75).</p>
     </div>
 
     <div class="split visual-row reverse">
       <div class="finding-copy">
-        <h3>H3 refuted. Successful orders took less time with both policies.</h3>
-        <p>Successful orders took 16.6 seconds on average with ACT, 19.0 seconds with Diffusion Policy and 23.3 seconds with a human operator.</p>
-        <p>Human pairs spent 9.9 of those 23.3 seconds communicating. Their execution time alone averaged 13.4 seconds, faster than Human–Diffusion (BF<sub>10</sub> = 15.4). The comparison with Human–ACT was inconclusive.</p>
+        <h3>Efficiency (H3 refuted)</h3>
+        <p>We measured completion time from the order announcement to delivery. On successful trials, Human–ACT (16.6 s) and Human–Diffusion (19.0 s) were both faster on average than Human–Human (23.3 s).</p>
+        <p>In a follow-up analysis, we subtracted the time human pairs spent explicitly coordinating (9.9 s on average). Their mean execution time was 13.4 s, faster than Human–Diffusion (BF<sub>10</sub> = 15.43). The comparison with Human–ACT was inconclusive (BF<sub>10</sub> = 1.57).</p>
       </div>
       <figure class="card figure-card"><img src="assets/completion-time.png" width="838" height="600" loading="lazy" alt="Bar chart of mean completion time: Human-Human 23.3 seconds, split into 13.4 seconds of execution and 9.9 seconds of communication; Human-ACT 16.6 seconds; Human-Diffusion 19.0 seconds. Bayes factors are 354 (ACT vs. Human-Human) and 3.19 (Diffusion vs. Human-Human)." /><figcaption class="caption">Error bars show 95% confidence intervals.</figcaption></figure>
     </div>
@@ -120,7 +120,7 @@
   <section id="taxonomy" class="band soft">
     <div class="wrap section">
       <h2 class="section-title">What goes wrong?</h2>
-      <p class="failure-intro">To understand where coordination broke down, four independent raters reviewed the trial videos. They identified <strong>95 collaboration failures across six categories</strong> in the ACT and Diffusion Policy trials. Agreement was high (Krippendorff’s α = 0.85). The counts below show how often each failure occurred.</p>
+      <p class="failure-intro">To understand how collaboration broke down, four independent raters analyzed the 192 Human–ACT and Human–Diffusion trials. They identified <strong>95 collaboration failures across six categories</strong>. Inter-rater agreement was high (Krippendorff’s α = 0.85 with a five-frame tolerance). The counts below show how often each failure occurred.</p>
       <figure class="card figure-card keyframes">
         <img src="assets/failure-keyframes.jpg" width="2000" height="897" loading="lazy" alt="Key frames from six study videos, three frames each: (a) passive waiting, the human is out of view waiting during a non-overlapping task; (b) redundant retrieval, both agents retrieve the same item; (c) capability miscalibration, the human expects the robot to move the box; (d) task model uncertainty, the human picks the wrong item; (e) safety avoidance, the human moves a hand away to avoid the robot; (f) safety conflict, unintended physical contact with the robot." />
         <figcaption class="caption">Red circles mark each failure. <a href="https://huggingface.co/spaces/therarelab/hrc-failures">Browse every coded clip →</a></figcaption>
