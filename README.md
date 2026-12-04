@@ -1,4 +1,4 @@
-# How well do ACT and Diffusion Policy work alongside people?
+# How well do ACT and Diffusion Policy work with people? What goes wrong?
 
 Project page for **Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models** (HRI 2027).
 
