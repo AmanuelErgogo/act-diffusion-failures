@@ -15,3 +15,5 @@ A static, dependency-free page served by GitHub Pages from `main`:
 - `assets/`: the study video, its poster frame, figures from the paper, and the link-preview image
 
 To preview locally, run `python3 -m http.server` in this folder and open http://localhost:8000.
+
+
