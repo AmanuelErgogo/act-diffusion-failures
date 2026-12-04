@@ -77,21 +77,19 @@
     </div>
     <div class="thesis band">
       <div class="wrap">
-      <div class="results">
-        <table>
-          <caption>96 trials per condition. Mean time includes successful trials only.</caption>
-          <thead><tr><th scope="col">Condition</th><th scope="col">Success</th><th scope="col">Mean time</th><th scope="col">Safety incidents</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Human–Human</th><td>99%</td><td>23.3 s</td><td>0</td></tr>
-            <tr><th scope="row">Human–ACT</th><td>81%</td><td>16.6 s</td><td>4</td></tr>
-            <tr><th scope="row">Human–Diffusion</th><td>75%</td><td>19.0 s</td><td>3</td></tr>
-          </tbody>
-        </table>
-        <div>
-          <p>When another person controlled the arm, participants completed 99% of orders. With ACT and Diffusion Policy, they completed 81% and 75%, respectively.</p>
-          <p>Seven safety incidents occurred across 288 trials. The evidence was inconclusive about differences between conditions (BF<sub>01</sub> = 1.75).</p>
+        <div class="results">
+          <div>
+            <h2>What we expected</h2>
+            <p>ACT and Diffusion Policy are usually evaluated on tasks a robot performs alone. We expected both policies to struggle when they had to coordinate with a person.</p>
+            <p>We also reviewed trial videos to identify recurring coordination failures and examine how they related to success, safety and completion time.</p>
+          </div>
+          <div>
+            <p>We compared each policy with a person remotely controlling the same arm.</p>
+            <p><strong>H1 · Lower success rates.</strong> Participants would complete a smaller share of orders.</p>
+            <p><strong>H2 · More safety conflicts.</strong> The person and the robot would reach for the same location at the same time more often.</p>
+            <p><strong>H3 · Longer completion times.</strong> Participants would take longer to finish an order.</p>
+          </div>
         </div>
-      </div>
       </div>
     </div>
     <div class="wrap performance-charts">
@@ -100,14 +98,19 @@
       <div class="finding-copy">
         <h3>What counted as success?</h3>
         <p>A trial counted as successful when the sealed box contained every prescribed item and reached the ready-to-order area.</p>
-        <p class="callout">Compared with another person controlling the arm, success was 18 percentage points lower with ACT and 24 points lower with Diffusion Policy.</p>
+        <p class="callout">As predicted, success fell from 99% with a human partner to 81% with ACT and 75% with Diffusion Policy.</p>
       </div>
+    </div>
+
+    <div class="finding-copy">
+      <h3>Did safety conflicts increase?</h3>
+      <p>We observed four incidents with ACT, three with Diffusion Policy and none with a human partner. With only seven incidents across 288 trials, the evidence for a difference was inconclusive (BF<sub>01</sub> = 1.75).</p>
     </div>
 
     <div class="split visual-row reverse">
       <div class="finding-copy">
-        <h3>How much time did human pairs spend communicating?</h3>
-        <p>Human pairs spent an average of 9.9 seconds communicating during successful trials. That left 13.4 seconds for execution.</p>
+        <h3>Did orders take longer with ACT or Diffusion Policy?</h3>
+        <p>Contrary to our prediction, successful trials were faster with ACT (16.6 s) and Diffusion Policy (19.0 s) than with a human partner (23.3 s). Human pairs spent 9.9 seconds communicating and 13.4 seconds executing the task on average.</p>
         <p>Execution alone was faster for human pairs than for Human–Diffusion (BF<sub>10</sub> = 15.4). The comparison with Human–ACT was inconclusive.</p>
       </div>
       <figure class="card figure-card"><img src="assets/completion-time.png" width="838" height="600" loading="lazy" alt="Bar chart of mean completion time: Human-Human 23.3 seconds, split into 13.4 seconds of execution and 9.9 seconds of communication; Human-ACT 16.6 seconds; Human-Diffusion 19.0 seconds. Bayes factors are 354 (ACT vs. Human-Human) and 3.19 (Diffusion vs. Human-Human)." /><figcaption class="caption">Error bars show 95% confidence intervals.</figcaption></figure>
