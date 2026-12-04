@@ -115,3 +115,46 @@ figure.card{margin:0}
   .results table { font-size: 13px; }
   .results th, .results td { padding: 9px 2px; }
 }
+
+/* Keep the overview and study video together. */
+.hero { display: grid; grid-template-columns: 1fr 1.08fr; gap: 36px; align-items: center; }
+.hero h1 { font-size: clamp(36px, 3.4vw, 48px); margin: 0 0 20px; }
+.hero .affil { margin-bottom: 18px; }
+.hero-actions { margin-bottom: 0; }
+.video-card { padding: 0; border: 0; }
+.video-card video { border-radius: 8px; }
+.caption, .quote cite, .nav nav a, footer { font-size: 15px; }
+.caption { padding: 10px 0 0; }
+.video-card .caption { text-align: center; }
+.tax-card h3, .implications h3 { margin-top: 0; font: 650 22px/1.22 system-ui, sans-serif; }
+.tax-card { display: flex; flex-direction: column; padding: 18px 0; border-color: var(--line); }
+.tax-card p { min-height: 0; margin: 4px 0 14px; color: #384540; }
+.tax-card strong { margin-top: auto; font-size: 16px; color: var(--accent); }
+.taxonomy-grid { column-gap: 32px; }
+.scope { padding: 24px 0 36px; border-top: 1px solid var(--line); }
+.scope h2 { margin: 0; font-size: 22px; }
+.scope p { max-width: 78ch; margin: 8px 0; font-size: 17px; }
+.cite .section-title { margin-bottom: 12px; }
+.cite .paper-title { margin-bottom: 22px; font-weight: 500; }
+.bibtex pre { font-size: 15px; white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-width: 1000px) {
+  .hero { grid-template-columns: 1fr; gap: 24px; }
+  .hero h1 { font-size: clamp(31px, 5vw, 40px); }
+  .intro { min-width: 0; }
+  .video-card { min-width: 0; }
+  .nav .brand { display: none; }
+  .nav nav { justify-content: space-between; gap: 12px; width: 100%; }
+  .nav { height: auto; padding: 14px 0; }
+  section[id],figure[id] { scroll-margin-top: 58px; }
+  .bibtex { padding: 56px 16px 18px; }
+}
+@media (max-width: 480px) {
+  .nav nav a[href="#video"] { display: none; }
+  .nav nav { gap: 6px; }
+  .nav nav a { font-size: 14px; }
+  .hero-actions .button { padding: 9px 10px; }
+  .hero .dek, .authors { font-size: 16px; }
+  .tax-card { padding: 14px 0 6px; }
+  .tax-card h3 { margin-bottom: 4px; }
+}
+.intro .button { padding: 9px 11px; gap: 6px; }
