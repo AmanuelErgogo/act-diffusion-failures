@@ -42,23 +42,24 @@
   <div class="wrap nav">
     <a class="brand" href="#top">HRC Failure Taxonomy</a>
     <nav aria-label="Primary navigation">
-      <a href="#video">Video</a>
-      <a href="#findings">Findings</a>
-      <a href="#taxonomy">Taxonomy</a>
-      <a href="#study">Study</a>
-      <a href="#resources">Resources</a>
+      <a href="#findings">Performance</a>
+      <a href="#taxonomy">Failures</a>
+      <a href="#design">Design</a>
+      <a href="#resources">Data</a>
+      <a href="#study">Scope</a>
       <a href="#cite">Cite</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-  <section class="hero wrap" id="top">
+  <section id="findings">
+    <div class="hero wrap" id="top">
     <div class="intro">
-    <h1>How well do ACT and Diffusion Policy work with people?<br><span>What goes wrong?</span></h1>
+    <h1>How well do ACT and Diffusion Policy work with people?</h1>
     <p class="authors">Amanuel Ergogo, Grant Henderson, Miguel Mateo Osorio Vela, Vidhi Mudaliar, Zhao Han</p>
     <p class="affil"><a href="https://therarelab.com">RARE Lab</a>, University of South Florida</p>
-    <p class="dek">In 288 medication kitting trials, 32 participants worked alongside the same robot arm. We compared success, completion time and safety when another person, ACT or Diffusion Policy controlled the arm.</p>
+    <p class="dek">We asked 32 people to prepare medication kits alongside a robot arm. Across 288 trials, the same arm was controlled by another participant, ACT or Diffusion Policy. We measured task success, completion time and safety incidents.</p>
     <div class="hero-actions">
       <a class="button primary" href="paper.pdf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper (PDF)</a>
       <a class="button" href="https://github.com/TheRARELab/robot-learning-error-analysis"><svg aria-hidden="true" viewBox="0 0 16 16"><path fill="currentColor" stroke="none" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Code</a>
@@ -73,11 +74,9 @@
       </video>
       <figcaption class="caption" id="video-caption"><a href="assets/study-video.mp4" download>Download video (MP4, 4:03)</a></figcaption>
     </figure>
-  </section>
-
-  <section class="thesis band" id="findings">
-    <div class="wrap">
-      <h2>Lower success rates with both policies, shorter times on successful trials</h2>
+    </div>
+    <div class="thesis band">
+      <div class="wrap">
       <div class="results">
         <table>
           <caption>96 trials per condition. Mean time includes successful trials only.</caption>
@@ -89,16 +88,13 @@
           </tbody>
         </table>
         <div>
-          <p><strong>Safety.</strong> Incidents were rare. The evidence was inconclusive about differences across conditions (BF<sub>01</sub> = 1.75).</p>
-          <p><strong>Six types of collaboration failure.</strong> Four independent raters identified 95 events in trials with ACT or Diffusion Policy. Agreement was high (Krippendorff’s α = 0.85).</p>
-          <a class="text-link" href="https://huggingface.co/spaces/therarelab/hrc-failures">Labeled failure videos (codebook)</a>
+          <p>When another person controlled the arm, participants completed 99% of orders. With ACT and Diffusion Policy, they completed 81% and 75%, respectively.</p>
+          <p>Seven safety incidents occurred across 288 trials. The evidence was inconclusive about differences between conditions (BF<sub>01</sub> = 1.75).</p>
         </div>
       </div>
+      </div>
     </div>
-  </section>
-
-  <section class="wrap section">
-    <h2 class="section-title">How often did participants complete the order?</h2>
+    <div class="wrap performance-charts">
     <div class="split visual-row">
       <figure class="card figure-card"><img src="assets/success-rate.png" width="750" height="600" loading="lazy" alt="Bar chart of mean collaboration success rate: Human-Human 0.99, Human-ACT 0.81, Human-Diffusion 0.75, with Bayes factors of 549 (ACT vs. Human-Human) and 4,629 (Diffusion vs. Human-Human)." /><figcaption class="caption">Error bars show 95% confidence intervals.</figcaption></figure>
       <div class="finding-copy">
@@ -110,27 +106,29 @@
 
     <div class="split visual-row reverse">
       <div class="finding-copy">
-        <h3>Why did human pairs take longer?</h3>
+        <h3>How much time did human pairs spend communicating?</h3>
         <p>Human pairs spent an average of 9.9 seconds communicating during successful trials. That left 13.4 seconds for execution.</p>
         <p>Execution alone was faster for human pairs than for Human–Diffusion (BF<sub>10</sub> = 15.4). The comparison with Human–ACT was inconclusive.</p>
       </div>
       <figure class="card figure-card"><img src="assets/completion-time.png" width="838" height="600" loading="lazy" alt="Bar chart of mean completion time: Human-Human 23.3 seconds, split into 13.4 seconds of execution and 9.9 seconds of communication; Human-ACT 16.6 seconds; Human-Diffusion 19.0 seconds. Bayes factors are 354 (ACT vs. Human-Human) and 3.19 (Diffusion vs. Human-Human)." /><figcaption class="caption">Error bars show 95% confidence intervals.</figcaption></figure>
     </div>
+    </div>
   </section>
 
   <section id="taxonomy" class="band soft">
     <div class="wrap section">
-      <h2 class="section-title">Six types of collaboration failure</h2>
+      <h2 class="section-title">What goes wrong?</h2>
+      <p class="failure-intro">Four independent raters identified <strong>95 collaboration failures across six categories</strong> in the ACT and Diffusion Policy trials. Agreement was high (Krippendorff’s α = 0.85). The counts below refer to individual events, which can occur even when an order is completed.</p>
       <figure class="card figure-card keyframes">
         <img src="assets/failure-keyframes.jpg" width="2000" height="897" loading="lazy" alt="Key frames from six study videos, three frames each: (a) passive waiting, the human is out of view waiting during a non-overlapping task; (b) redundant retrieval, both agents retrieve the same item; (c) capability miscalibration, the human expects the robot to move the box; (d) task model uncertainty, the human picks the wrong item; (e) safety avoidance, the human moves a hand away to avoid the robot; (f) safety conflict, unintended physical contact with the robot." />
         <figcaption class="caption">Red circles mark each failure. <a href="https://huggingface.co/spaces/therarelab/hrc-failures">Browse every coded clip →</a></figcaption>
       </figure>
 
       <div class="taxonomy-grid">
-        <article class="tax-card"><h3>Passive Waiting</h3><p>The human remains idle despite available non-overlapping work while inferring the robot’s next subtask.</p><strong>33 instances</strong></article>
-        <article class="tax-card"><h3>Redundant Retrieval</h3><p>Both agents attempt to retrieve—or have retrieved—the same item.</p><strong>19 instances</strong></article>
+        <article class="tax-card"><h3>Passive Waiting</h3><p>The person waits to see what the robot will do even though they could work on another step.</p><strong>33 instances</strong></article>
+        <article class="tax-card"><h3>Redundant Retrieval</h3><p>The person and the robot reach for or retrieve the same item.</p><strong>19 instances</strong></article>
         <article class="tax-card"><h3>Capability Miscalibration</h3><p>The human waits for or delegates an action the robot cannot or does not execute.</p><strong>13 instances</strong></article>
-        <article class="tax-card"><h3>Task Model Uncertainty</h3><p>The human slows down or mis-sequences actions because the task state or next step is unclear.</p><strong>12 instances</strong></article>
+        <article class="tax-card"><h3>Task Model Uncertainty</h3><p>The person hesitates or takes steps out of order because they are unsure what has already been done.</p><strong>12 instances</strong></article>
         <article class="tax-card"><h3>Safety Avoidance</h3><p>The human halts or changes motion to avoid potential contact with the robot.</p><strong>11 instances</strong></article>
         <article class="tax-card"><h3>Safety Conflict</h3><p>Unintended physical contact occurs between the human and robot.</p><strong>7 instances</strong></article>
       </div>
@@ -146,43 +144,13 @@
     </div>
   </section>
 
-  <section id="study" class="wrap section">
-    <h2 class="section-title">How participants packed a medication kit</h2>
-    <div class="study-grid">
-      <figure class="card setup">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="assets/task-setup.jpg" />
-          <img src="assets/kitting.gif" width="480" height="360" loading="lazy" alt="The arm retrieves a bottle from the left tray and places it in the patient box. A participant reaches in to check the order." />
-        </picture>
-        <figcaption class="caption">The arm brings a bottle to the box. The participant then checks the order.</figcaption>
-        <details><summary>Workstation and study procedure</summary>
-        <div class="setup-pair">
-          <img src="assets/task-setup.jpg" width="900" height="1200" loading="lazy" alt="Collaborative medication kitting workstation: a participant places a bottle in the patient box while an SO-ARM 101 robot arm reaches into a medicine tray. Labeled: medicine tray 1, medicine bottle, patient box, medicine tray 2, and the Ready-to-Order drop zone, with an overhead camera on a stand." />
-          <img src="assets/study-procedure.png" width="731" height="1595" loading="lazy" alt="Study procedure in four steps: (1) Demonstrations, 602 teleoperated episodes with a leader-follower arm; (2) Policy training, ACT and Diffusion Policy trained on the same data for 100k iterations; (3) User study, N = 32, within-subjects, 3 trials per condition: Human-Human, Human-ACT, Human-Diffusion; (4) Video analysis, 4 coders (alpha = 0.85), 95 failures in a six-category taxonomy." />
-        </div>
-        </details>
-      </figure>
-      <div class="study-copy">
-        <p>Participants and the robot shared two trays of bottles. For each order, they retrieved the requested bottles, packed them into a patient box, verified the contents, sealed the box and delivered it to the pickup area.</p>
-        <div class="method-list">
-          <div><b>Conditions</b><span>Human-Human (another participant teleoperated the arm), Human-ACT, Human-Diffusion</span></div>
-          <div><b>Policies</b><span>We trained both policies on the same 602 teleoperated demonstrations collected in our lab.</span></div>
-          <div><b>Design</b><span>Within-subjects, Latin-square counterbalanced, 3 trials per condition (288 trials)</span></div>
-          <div><b>Measures</b><span>Task success, completion time, and safety, analyzed with Bayesian RM-ANOVA</span></div>
-          <div><b>Failure analysis</b><span>Grounded-theory video coding by four independent coders</span></div>
-          <div><b>Reliability</b><span>Krippendorff’s α = 0.85 with a five-frame (0.17 s) tolerance</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band dark">
+  <section id="design" class="band dark">
     <div class="wrap section">
       <h2 class="section-title light">Designing robots to work alongside people</h2>
       <div class="implications">
-        <article><h3>Make intent legible</h3><p>Communicate the next subtask or near-term target so people can choose what to do next.</p></article>
-        <article><h3>Calibrate capabilities &amp; uncertainty</h3><p>Help people form accurate expectations about what the robot can do, where it is uncertain, and when assistance may be needed.</p></article>
-        <article><h3>Enable interruption &amp; replanning</h3><p>Our follow-up work, PARC, grounds adaptation in execution evidence. If a person picks up a bottle the robot was about to retrieve, the robot should verify what changed, interrupt the reach and update the plan.</p></article>
+        <article><h3>Show the next move</h3><p>To reduce waiting and duplicate retrievals, signal which bottle the robot will pick up before it reaches for it.</p></article>
+        <article><h3>Make limits clear</h3><p>If the robot can retrieve bottles but cannot move the box, tell the person which step they need to handle.</p></article>
+        <article><h3>Adapt as the task changes</h3><p>Our follow-up work, PARC, uses evidence from execution to update the plan. If a person retrieves the robot’s target bottle, the robot should interrupt its reach and check which items are still missing.</p></article>
       </div>
     </div>
   </section>
@@ -205,14 +173,15 @@
     </div>
   </section>
 
-  <section class="wrap scope">
-    <h2>Study scope</h2>
-    <p>We studied one robot arm and one medication kitting task. Handovers, mobile robots and tasks spanning multiple rooms may reveal other types of failure.</p>
+  <section id="study" class="wrap scope">
+    <h2 class="section-title">Study scope</h2>
+    <p>We trained both policies on the same 602 demonstrations collected in our lab. Each participant attempted three trials per condition, with the order counterbalanced across participants.</p>
+    <p>These findings apply to one arm and one medication kitting task. Other settings, such as mobile robots performing handovers, may reveal different coordination failures.</p>
   </section>
 
   <section id="cite" class="band soft">
     <div class="wrap section cite">
-      <h2 class="section-title">Cite this paper</h2>
+      <h2 class="section-title">Cite</h2>
       <p class="paper-title">Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models</p>
       <div class="bibtex card">
         <button class="copy-btn" type="button" data-copy="bibtex">Copy</button>
