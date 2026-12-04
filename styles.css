@@ -69,3 +69,37 @@ figure.card{margin:0}
   .setup-pair img:last-child{max-width:240px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button:hover,.resource:hover{transform:none}}
+
+/* Compact presentation for reading and comparing study results. */
+:root {
+  --bg: white;
+  --soft: #f5f8f7;
+  --accent: #11685d;
+  --radius: 8px;
+  --shadow: none;
+}
+.site-header { background: white; }
+.hero, .section, .thesis { padding: clamp(30px, 5vw, 58px) 0; }
+.hero h1, .section-title, .thesis h2, .finding-copy h3, .implications h3 {
+  font-family: inherit;
+  line-height: 1.16;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+.hero h1 { font-size: clamp(34px, 5vw, 58px); margin: 12px 0 18px; }
+.section-title, .thesis h2 { font-size: clamp(26px, 3vw, 36px); margin: 10px 0 24px; }
+.finding-copy h3, .implications h3 { font-size: 23px; }
+.hero .dek, .study-copy > p, .lead, .thesis p { font: 18px/1.55 system-ui, sans-serif; color: #364440; }
+.hero-actions { margin: 20px 0 26px; gap: 8px; }
+.button { border-radius: 6px; padding: 9px 13px; font-size: 15px; }
+.button.primary { background: var(--accent); border-color: var(--accent); }
+.thesis, .dark { background: var(--soft); color: var(--ink); }
+.dark .light, .implications p { color: var(--ink); }
+.dark .section-kicker, .implications span { color: var(--accent); }
+.implications article { background: white; border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+.stat.accent { background: var(--soft); }
+.stats-grid, .taxonomy-grid { margin-bottom: 32px; }
+.visual-row { margin: 36px 0; }
+.setup summary { cursor: pointer; color: var(--accent); font-weight: 600; margin: 14px 0 4px; }
+.setup-pair { margin-top: 12px; }
+.resource:hover { box-shadow: none; transform: none; border-color: var(--accent); }
