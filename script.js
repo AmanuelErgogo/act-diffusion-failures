@@ -1,25 +1,31 @@
-// Keep the page dependency-free. External resources intentionally open directly.
-document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
-  const target=document.querySelector(a.getAttribute('href'));
-  if(target){
-    e.preventDefault();
-    const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    target.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
-    history.replaceState(null,'',a.getAttribute('href'));
+const modal = document.querySelector('#example');
+document.querySelectorAll('.frames').forEach(button => {
+  button.addEventListener('click', () => {
+    modal.querySelector('h3').textContent = button.parentElement.querySelector('h3').textContent;
+    modal.querySelector('p').textContent = button.dataset.caption;
+    for (const prop of ['--x', '--y']) modal.style.setProperty(prop, button.style.getPropertyValue(prop));
+    modal.showModal();
+  });
+});
+modal.addEventListener('click', event => {
+  const rect = modal.getBoundingClientRect();
+  if (event.target === modal && (event.clientX < rect.left || event.clientX > rect.right ||
+      event.clientY < rect.top || event.clientY > rect.bottom)) modal.close();
+});
+const copy = document.querySelector('[data-copy]');
+copy.addEventListener('click', async () => {
+  const source = document.getElementById('bibtex');
+  try {
+    await navigator.clipboard.writeText(source.textContent.trim());
+    copy.textContent = 'Copied';
+  } catch {
+    source.closest('details').open = true;
+    const range = document.createRange();
+    range.selectNodeContents(source);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    copy.textContent = 'Text selected';
   }
-}));
-
-// Copy-to-clipboard for the BibTeX block.
-document.querySelectorAll('[data-copy]').forEach(btn=>btn.addEventListener('click',async()=>{
-  const text=document.getElementById(btn.dataset.copy).innerText.trim();
-  try{
-    await navigator.clipboard.writeText(text);
-    btn.textContent='Copied';
-  }catch(err){
-    const range=document.createRange();
-    range.selectNodeContents(document.getElementById(btn.dataset.copy));
-    const sel=window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
-    btn.textContent='Selected, press Ctrl+C';
-  }
-  setTimeout(()=>{btn.textContent='Copy';},2000);
-}));
+  setTimeout(() => { copy.textContent = 'Copy BibTeX'; }, 2200);
+});

@@ -33,7 +33,7 @@
   <meta name="citation_publication_date" content="2027" />
   <meta name="citation_pdf_url" content="https://amanuelergogo.github.io/act-diffusion-failures/paper.pdf" />
 
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -81,7 +81,7 @@
     </div>
     <div class="thesis band">
       <div class="wrap">
-        <div style="max-width: 80ch; margin: 0 auto; display: grid; gap: 1em">
+        <div class="hypotheses">
           <h3 style="margin: 0">We believe</h3>
           <p><strong>H1 – Lower Effectiveness.</strong> Visuomotor policies will underperform in human-robot collaborative tasks compared to human partners, measured by the percentage of completed collaborations.</p>
           <p><strong>H2 – Less Safe.</strong> Visuomotor policies will have more safety violations than the human partner, measured by the rate of simultaneous and conflicting access to shared task space.</p>
@@ -90,53 +90,54 @@
         </div>
       </div>
     </div>
-    <div class="wrap performance-charts">
-    <div class="split visual-row">
-      <figure class="card figure-card"><img src="assets/success-rate.png" width="750" height="600" loading="lazy" alt="Bar chart of mean collaboration success rate: Human-Human 0.99, Human-ACT 0.81, Human-Diffusion 0.75, with Bayes factors of 549 (ACT vs. Human-Human) and 4,629 (Diffusion vs. Human-Human)." /><figcaption class="caption">Error bars show 95% confidence intervals.</figcaption></figure>
-      <div class="finding-copy">
-        <h3>Effectiveness (H1 supported)</h3>
-        <p>A trial was successful if the box contained all prescribed items, was sealed and reached the designated delivery area.</p>
-        <p>Success was higher in Human–Human (99%) than in Human–ACT (81%) or Human–Diffusion (75%). Evidence for a difference between the two policies was weak (BF<sub>10</sub> = 2.80).</p>
-      </div>
-    </div>
-
-    <div class="finding-copy">
-      <h3>Safety (H2 inconclusive)</h3>
-      <p>Raters recorded a safety conflict when the participant and the robot accessed the same tray location simultaneously or made unintended physical contact.</p>
-      <p>In 96 trials per condition, raters recorded no conflicts in Human–Human, four in Human–ACT and three in Human–Diffusion. The evidence only weakly favored no difference across conditions (BF<sub>01</sub> = 1.75).</p>
-    </div>
-
-    <div class="split visual-row reverse">
-      <div class="finding-copy">
-        <h3>Efficiency (H3 refuted)</h3>
-        <p>We measured completion time from the order announcement to delivery. On successful trials, Human–ACT (16.6 s) and Human–Diffusion (19.0 s) were both faster on average than Human–Human (23.3 s).</p>
-        <p>In a follow-up analysis, we subtracted the time human pairs spent explicitly coordinating (9.9 s on average). Their mean execution time was 13.4 s, faster than Human–Diffusion (BF<sub>10</sub> = 15.43). The comparison with Human–ACT was inconclusive (BF<sub>10</sub> = 1.57).</p>
-      </div>
-      <figure class="card figure-card"><img src="assets/completion-time.png" width="838" height="600" loading="lazy" alt="Bar chart of mean completion time: Human-Human 23.3 seconds, split into 13.4 seconds of execution and 9.9 seconds of communication; Human-ACT 16.6 seconds; Human-Diffusion 19.0 seconds. Bayes factors are 354 (ACT vs. Human-Human) and 3.19 (Diffusion vs. Human-Human)." /><figcaption class="caption">Error bars show 95% confidence intervals.</figcaption></figure>
-    </div>
-    </div>
+<div class="wrap outcomes section">
+<article class="outcome"><h3>Effectiveness</h3><p class="verdict">H1 supported</p><figure class="metric"><figcaption>Successful trials</figcaption><div class="row"><span>Human–Human</span><span class="track"><i class="c0" style="width:99.000%"></i></span><b>99%</b></div><div class="row"><span>Human–ACT</span><span class="track"><i class="c1" style="width:81.000%"></i></span><b>81%</b></div><div class="row"><span>Human–Diffusion</span><span class="track"><i class="c2" style="width:75.000%"></i></span><b>75%</b></div></figure><p>A trial was successful if the box contained all prescribed items, was sealed and reached the designated delivery area.</p>
+        <p>Success was higher in Human–Human (99%) than in Human–ACT (81%) or Human–Diffusion (75%). Evidence for a difference between the two policies was weak (BF<sub>10</sub> = 2.80).</p><details class="original"><summary>View original figure</summary><figure class="card figure-card"><a href="assets/success-rate.png" title="Open full-size figure"><img src="assets/success-rate.png" width="750" height="600" loading="lazy" alt="Bar chart of mean collaboration success rate: Human-Human 0.99, Human-ACT 0.81, Human-Diffusion 0.75, with Bayes factors of 549 (ACT vs. Human-Human) and 4,629 (Diffusion vs. Human-Human)." /></a><figcaption class="caption">Error bars show 95% confidence intervals.</figcaption></figure></details></article>
+<article class="outcome"><h3>Safety</h3><p class="verdict">H2 inconclusive</p><figure class="metric"><figcaption>Safety conflicts in 96 trials</figcaption><div class="row"><span>Human–Human</span><span class="dots" aria-hidden="true"></span><b>0</b></div><div class="row"><span>Human–ACT</span><span class="dots" aria-hidden="true"><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i></span><b>4</b></div><div class="row"><span>Human–Diffusion</span><span class="dots" aria-hidden="true"><i class="c2"></i><i class="c2"></i><i class="c2"></i></span><b>3</b></div></figure><p>Raters recorded a safety conflict when the participant and the robot accessed the same tray location simultaneously or made unintended physical contact.</p>
+      <p>In 96 trials per condition, raters recorded no conflicts in Human–Human, four in Human–ACT and three in Human–Diffusion. The evidence only weakly favored no difference across conditions (BF<sub>01</sub> = 1.75).</p></article>
+<article class="outcome"><h3>Efficiency</h3><p class="verdict">H3 refuted</p><figure class="metric"><figcaption>Mean time on successful trials</figcaption><div class="row"><span>Human–Human</span><span class="track"><i class="c0" style="width:93.200%"></i></span><b>23.3 s</b></div><div class="row"><span>Human–ACT</span><span class="track"><i class="c1" style="width:66.400%"></i></span><b>16.6 s</b></div><div class="row"><span>Human–Diffusion</span><span class="track"><i class="c2" style="width:76.000%"></i></span><b>19.0 s</b></div></figure><p>We measured completion time from the order announcement to delivery. On successful trials, Human–ACT (16.6 s) and Human–Diffusion (19.0 s) were both faster on average than Human–Human (23.3 s).</p>
+        <p>In a follow-up analysis, we subtracted the time human pairs spent explicitly coordinating (9.9 s on average). Their mean execution time was 13.4 s, faster than Human–Diffusion (BF<sub>10</sub> = 15.43). The comparison with Human–ACT was inconclusive (BF<sub>10</sub> = 1.57).</p><details class="original"><summary>View original figure</summary><figure class="card figure-card"><a href="assets/completion-time.png" title="Open full-size figure"><img src="assets/completion-time.png" width="838" height="600" loading="lazy" alt="Bar chart of mean completion time: Human-Human 23.3 seconds, split into 13.4 seconds of execution and 9.9 seconds of communication; Human-ACT 16.6 seconds; Human-Diffusion 19.0 seconds. Bayes factors are 354 (ACT vs. Human-Human) and 3.19 (Diffusion vs. Human-Human)." /></a><figcaption class="caption">Error bars show 95% confidence intervals.</figcaption></figure></details></article>
+</div>
   </section>
 
   <section id="taxonomy" class="band soft">
     <div class="wrap section">
       <h2 class="section-title">What goes wrong?</h2>
       <p class="failure-intro">To understand how collaboration broke down, four independent raters analyzed the 192 Human–ACT and Human–Diffusion trials. They identified <strong>95 collaboration failures across six categories</strong>. Inter-rater agreement was high (Krippendorff’s α = 0.85 with a five-frame tolerance). The counts below show how often each failure occurred.</p>
-      <figure class="card figure-card keyframes">
-        <img src="assets/failure-keyframes.jpg" width="2000" height="897" loading="lazy" alt="Key frames from six study videos, three frames each: (a) passive waiting, the human is out of view waiting during a non-overlapping task; (b) redundant retrieval, both agents retrieve the same item; (c) capability miscalibration, the human expects the robot to move the box; (d) task model uncertainty, the human picks the wrong item; (e) safety avoidance, the human moves a hand away to avoid the robot; (f) safety conflict, unintended physical contact with the robot." />
-        <figcaption class="caption">Red circles mark each failure. <a href="https://huggingface.co/spaces/therarelab/hrc-failures">Browse every coded clip →</a></figcaption>
-      </figure>
-
-      <div class="taxonomy-grid">
-        <article class="tax-card"><h3>Passive Waiting</h3><p>The person waits to see what the robot will do even though they could work on another step.</p><strong>33 instances</strong></article>
-        <article class="tax-card"><h3>Redundant Retrieval</h3><p>The person and the robot reach for or retrieve the same item.</p><strong>19 instances</strong></article>
-        <article class="tax-card"><h3>Capability Miscalibration</h3><p>The human waits for or delegates an action the robot cannot or does not execute.</p><strong>13 instances</strong></article>
-        <article class="tax-card"><h3>Task Model Uncertainty</h3><p>The person hesitates or takes steps out of order because they are unsure what has already been done.</p><strong>12 instances</strong></article>
-        <article class="tax-card"><h3>Safety Avoidance</h3><p>The human halts or changes motion to avoid potential contact with the robot.</p><strong>11 instances</strong></article>
-        <article class="tax-card"><h3>Safety Conflict</h3><p>Unintended physical contact occurs between the human and robot.</p><strong>7 instances</strong></article>
-      </div>
-
+<div class="taxonomy-grid">
+<article class="tax-card">
+ <button type="button" class="frames" aria-label="Enlarge Passive Waiting example" data-caption="The person waits out of view while the robot works on a separate step." style="--x:0%;--y:0%"><span class="strip"></span><span class="expand" aria-hidden="true">⤢</span></button>
+ <h3>Passive Waiting</h3><p>The person waits to see what the robot will do even though they could work on another step.</p><strong>33 instances</strong>
+</article>
+<article class="tax-card">
+ <button type="button" class="frames" aria-label="Enlarge Redundant Retrieval example" data-caption="Both reach for the same bottle." style="--x:100%;--y:0%"><span class="strip"></span><span class="expand" aria-hidden="true">⤢</span></button>
+ <h3>Redundant Retrieval</h3><p>The person and the robot reach for or retrieve the same item.</p><strong>19 instances</strong>
+</article>
+<article class="tax-card">
+ <button type="button" class="frames" aria-label="Enlarge Capability Miscalibration example" data-caption="The person expects the robot to move the box." style="--x:0%;--y:47.3%"><span class="strip"></span><span class="expand" aria-hidden="true">⤢</span></button>
+ <h3>Capability Miscalibration</h3><p>The human waits for or delegates an action the robot cannot or does not execute.</p><strong>13 instances</strong>
+</article>
+<article class="tax-card">
+ <button type="button" class="frames" aria-label="Enlarge Task Model Uncertainty example" data-caption="The person picks up the wrong item." style="--x:100%;--y:47.3%"><span class="strip"></span><span class="expand" aria-hidden="true">⤢</span></button>
+ <h3>Task Model Uncertainty</h3><p>The person hesitates or takes steps out of order because they are unsure what has already been done.</p><strong>12 instances</strong>
+</article>
+<article class="tax-card">
+ <button type="button" class="frames" aria-label="Enlarge Safety Avoidance example" data-caption="The person moves a hand away to avoid the robot." style="--x:0%;--y:94.7%"><span class="strip"></span><span class="expand" aria-hidden="true">⤢</span></button>
+ <h3>Safety Avoidance</h3><p>The human halts or changes motion to avoid potential contact with the robot.</p><strong>11 instances</strong>
+</article>
+<article class="tax-card">
+ <button type="button" class="frames" aria-label="Enlarge Safety Conflict example" data-caption="The robot makes unintended contact with the person’s hand." style="--x:100%;--y:94.7%"><span class="strip"></span><span class="expand" aria-hidden="true">⤢</span></button>
+ <h3>Safety Conflict</h3><p>Unintended physical contact occurs between the human and robot.</p><strong>7 instances</strong>
+</article>
+</div>
+<a class="text-link" href="https://huggingface.co/spaces/therarelab/hrc-failures">Browse every coded clip →</a>
+<dialog id="example" aria-labelledby="example-title">
+ <header><h3 id="example-title"></h3><form method="dialog"><button autofocus aria-label="Close example">×</button></form></header>
+ <div class="sequence" aria-hidden="true"><span></span><span></span><span></span></div>
+ <p></p>
+</dialog>
       <div class="split visual-row">
-        <figure class="card figure-card wide"><img src="assets/failure-distribution.png" width="1000" height="425" loading="lazy" alt="Horizontal stacked bar chart of failure counts by category, split by condition (Human-ACT, Human-Diffusion): Passive Wait 17 and 16 (33); Redundant Retrieval 9 and 10 (19); Capability Miscalibration 8 and 5 (13); Task Model Uncertainty 9 and 3 (12); Safety Avoidance 7 and 4 (11); Safety Conflict 4 and 3 (7)." /></figure>
+        <figure class="distribution" aria-label="Failure events by condition and total"><figcaption><span class="act">Human–ACT</span><span class="diff">Human–Diffusion</span></figcaption><div class="dist-row"><span>Passive Waiting</span><span class="stack"><b class="c1" style="width:51.515151515151516%">17</b><b class="c2" style="width:48.484848484848484%">16</b></span><strong>33</strong></div><div class="dist-row"><span>Redundant Retrieval</span><span class="stack"><b class="c1" style="width:27.272727272727273%">9</b><b class="c2" style="width:30.303030303030305%">10</b></span><strong>19</strong></div><div class="dist-row"><span>Capability Miscalibration</span><span class="stack"><b class="c1" style="width:24.242424242424242%">8</b><b class="c2" style="width:15.151515151515152%">5</b></span><strong>13</strong></div><div class="dist-row"><span>Task Model Uncertainty</span><span class="stack"><b class="c1" style="width:27.272727272727273%">9</b><b class="c2" style="width:9.090909090909092%">3</b></span><strong>12</strong></div><div class="dist-row"><span>Safety Avoidance</span><span class="stack"><b class="c1" style="width:21.21212121212121%">7</b><b class="c2" style="width:12.121212121212121%">4</b></span><strong>11</strong></div><div class="dist-row"><span>Safety Conflict</span><span class="stack"><b class="c1" style="width:12.121212121212121%">4</b><b class="c2" style="width:9.090909090909092%">3</b></span><strong>7</strong></div></figure>
         <div class="finding-copy">
           <h3>Over half of failures involved dividing up the work</h3>
           <p>Passive waiting and redundant retrieval accounted for 52 of 95 failures (54.7%). Participants often had to infer the robot’s next move from its motion.</p>
@@ -150,9 +151,9 @@
     <div class="wrap section">
       <h2 class="section-title light">Designing robots to work alongside people</h2>
       <div class="implications">
-        <article><h3>Show the next move (Intent)</h3><p>To reduce waiting and duplicate retrievals, signal which bottle the robot will pick up before it reaches for it.</p></article>
+        <article><h3>Show the next move (Intent)</h3><p>Signal which bottle the robot will pick up before it reaches for it. This can help people decide what to do next without waiting or reaching for the same bottle.</p></article>
         <article><h3>Clarify capabilities and uncertainty</h3><p>Tell people what the robot can do and when it needs help. For example, if it cannot identify a bottle with confidence, ask the person to confirm it.</p></article>
-        <article><h3>Interrupt, replan, and adapt to human actions</h3><p>Ground adaptation and replanning in evidence gathered during execution. Track which subtasks are ready to start and which outcomes have already been achieved. If an action fails or conditions change, use that evidence to retry, skip, or reorder subtasks.</p></article>
+        <article><h3>Interrupt, replan, and adapt to human actions</h3><p>Use evidence gathered during execution to replan. If an action fails or a person completes a step, check which subtasks are ready, then retry, skip, or reorder them.</p></article>
       </div>
     </div>
   </section>
@@ -161,17 +162,13 @@
     <div class="split codebook-section">
       <div>
         <h2 class="section-title">Explore the study data</h2>
-        <p class="lead">Browse all 288 recordings or use the codebook to find clips labeled by failure type.</p>
+        <p class="lead">Ask your own questions about the 288 trials, or start with this one.</p>
         <h3>Are successful trials longer with passive waiting?</h3>
-        <p>Try this question in the data explorer, or ask your own. Group successful trials by whether passive waiting occurred, then compare completion times within each policy.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="https://huggingface.co/spaces/therarelab/hrc-failures">Labeled failure videos (codebook)</a>
-          <a class="button" href="https://huggingface.co/datasets/therarelab/codebook-videos">All 288 videos</a>
-          <a class="button" href="https://huggingface.co/spaces/therarelab/hrc-experiment-explorer">Per-trial data explorer</a>
-          <a class="button" href="https://github.com/TheRARELab/robot-learning-error-analysis">Analysis code</a>
-        </div>
+        <p>For each policy, compare completion times for successful trials with and without passive waiting.</p>
+        <a class="button primary" href="https://huggingface.co/spaces/therarelab/hrc-experiment-explorer">Open the per-trial data explorer →</a>
+        <div class="more"><a href="https://huggingface.co/spaces/therarelab/hrc-failures">Labeled failure videos (codebook)</a><a href="https://huggingface.co/datasets/therarelab/codebook-videos">All 288 videos</a><a href="https://github.com/TheRARELab/robot-learning-error-analysis">Analysis code</a></div>
       </div>
-      <figure class="card codebook-shot"><img src="assets/codebook-home.jpg" width="1000" height="661" loading="lazy" alt="Home page of the interactive codebook: a search box above cards for the six failure categories plus Success and Failure, each with a short definition and its video and segment counts." /></figure>
+      <figure class="card codebook-shot"><a href="https://huggingface.co/spaces/therarelab/hrc-failures"><img src="assets/codebook-home.jpg" width="1000" height="661" loading="lazy" alt="Home page of the interactive codebook: a search box above cards for the six failure categories plus Success and Failure, each with a short definition and its video and segment counts." /></a></figure>
     </div>
   </section>
 
@@ -185,8 +182,9 @@
     <div class="wrap section cite">
       <h2 class="section-title">Cite</h2>
       <p class="paper-title">Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models</p>
-      <div class="bibtex card">
-        <button class="copy-btn" type="button" data-copy="bibtex">Copy</button>
+      <div class="bibtex">
+        <button class="copy-btn" type="button" data-copy="bibtex">Copy BibTeX</button>
+        <details><summary>BibTeX</summary>
 <pre id="bibtex"><code>@inproceedings{ergogo2027hrc,
   title     = {{Human-Robot Collaboration Performance and Failure Taxonomy
                in Generative Visuomotor Models}},
@@ -199,7 +197,7 @@
   address   = {New York, NY, USA},
   numpages  = {10},
   publisher = {Association for Computing Machinery}
-}</code></pre>
+}</code></pre></details>
       </div>
     </div>
   </section>
@@ -211,6 +209,6 @@
     <a href="mailto:aergogo@usf.edu">aergogo@usf.edu</a>
   </div>
 </footer>
-<script src="script.js"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>
