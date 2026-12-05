@@ -35,18 +35,11 @@
 
   <link rel="stylesheet" href="styles.css?v=2" />
   <style>
-    .paper-header { text-align:center; padding-top:clamp(28px,3.6vw,52px) }
-    .paper-header h1 { max-width:1060px; margin:auto; font-size:clamp(27px,3.1vw,44px) }
-    .paper-header .authors { margin:18px auto 0; font-size:clamp(16px,1.4vw,19px); text-wrap:balance }
+    .paper-header { margin:18px 0 20px; font-size:15px; line-height:1.45 }
+    .paper-header .paper-title { font-size:17px; font-weight:600; text-wrap:balance }
+    .paper-header .authors { margin-top:8px; text-wrap:pretty }
     .authors span { white-space:nowrap }
-    .paper-header .affil { margin:6px 0 0 }
-    .intro h2 { font-size:clamp(25px,2.25vw,33px); margin-bottom:16px }
-    .hero { padding-top:clamp(30px,3.6vw,50px) }
-    @media(max-width:640px) {
-      .paper-header { text-align:left }
-      .paper-header .authors { text-wrap:wrap; margin-top:14px }
-      .paper-header .affil { font-size:15px }
-    }
+    .paper-header .affil { margin:4px 0 0; font-size:inherit }
   </style>
 </head>
 <body>
@@ -68,14 +61,14 @@
 
 <main id="main">
   <section id="findings">
-    <header class="paper-header wrap" id="top">
-      <h1>Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models</h1>
+    <div class="hero wrap" id="top">
+    <div class="intro">
+    <h1>How well do ACT and Diffusion Policy work with people?</h1>
+    <header class="paper-header">
+      <p class="paper-title">Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models</p>
       <p class="authors"><span>Amanuel Ergogo,</span> <span>Grant Henderson,</span> <span>Miguel Mateo Osorio Vela,</span> <span>Vidhi Mudaliar,</span> <span>Zhao Han</span></p>
       <p class="affil"><a href="https://therarelab.com">RARE Lab</a>, University of South Florida</p>
     </header>
-    <div class="hero wrap">
-    <div class="intro">
-    <h2>How well do ACT and Diffusion Policy work with people?</h2>
     <p class="dek">In a collaborative medication kitting task, 32 participants worked alongside the same robot arm. Another participant teleoperated the arm in the Human–Human condition. ACT and Diffusion Policy controlled it in the Human–ACT and Human–Diffusion conditions, respectively. Each participant attempted three trials per condition, for 288 trials in total.</p>
     <div class="hero-actions">
       <a class="button primary" href="paper.pdf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper (PDF)</a>
