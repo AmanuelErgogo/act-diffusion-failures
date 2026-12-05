@@ -38,17 +38,13 @@
     #top.hero { display:block; padding-top:clamp(24px,3vw,42px); max-width:1160px }
     .intro h1 { font-size:clamp(29px,3.1vw,40px); text-align:center }
     .intro #video { max-width:720px; margin:clamp(18px,2vw,26px) auto 0 }
-    .intro .paper-header { text-align:center }
+    .intro .dek { margin-top:24px }
     .intro > p { max-width:76ch; margin-inline:auto }
     .intro .hero-actions { max-width:100%; justify-content:center }
     @media(max-width:640px) {
-      .intro h1, .intro .paper-header { text-align:left }
+      .intro h1 { text-align:left }
     }
-    .paper-header { margin:18px 0 20px; font-size:15px; line-height:1.45 }
-    .paper-header .paper-title { font-size:17px; font-weight:600; text-wrap:balance }
-    .paper-header .authors { margin-top:8px; text-wrap:pretty }
-    .authors span { white-space:nowrap }
-    .paper-header .affil { margin:4px 0 0; font-size:inherit }
+    .footer-grid { flex-wrap:wrap }
   </style>
 </head>
 <body>
@@ -81,11 +77,6 @@
         </picture>
       </a>
     </figure>
-    <header class="paper-header">
-      <p class="paper-title">Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models</p>
-      <p class="authors"><span>Amanuel Ergogo,</span> <span>Grant Henderson,</span> <span>Miguel Mateo Osorio Vela,</span> <span>Vidhi Mudaliar,</span> <span>Zhao Han</span></p>
-      <p class="affil"><a href="https://therarelab.com">RARE Lab</a>, University of South Florida</p>
-    </header>
     <p class="dek">ACT and Diffusion Policy are two leading visuomotor policies that perform well in solo manipulation. Does that performance carry over to collaborative manipulation? What can go wrong?</p>
     <p>Across 288 trials, 32 participants packed medication kits alongside a robot arm controlled by ACT, Diffusion Policy, or another person. We compared success rates, safety, and completion times across the three conditions and analyzed how collaboration broke down.</p>
     <div class="hero-actions">
@@ -226,6 +217,7 @@
 
 <footer>
   <div class="wrap footer-grid">
+    <div><a href="https://therarelab.com">RARE Lab</a>, <a href="https://www.usf.edu/">University of South Florida (USF)</a></div>
     <div>Supported in part by the U.S. National Science Foundation (2529206)</div>
     <a href="mailto:aergogo@usf.edu">aergogo@usf.edu</a>
   </div>
