@@ -32,7 +32,6 @@ h3{font-size:22px}
 .hero-actions,.more{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .button,.copy-btn{display:inline-flex;justify-content:center;align-items:center;gap:6px;padding:9px 12px;min-height:44px;border-radius:6px;border:1px solid #b4c3c0;text-decoration:none;font-size:15px;font-weight:650;color:var(--ink);background:white;text-align:center}
 .button:hover,.copy-btn:hover{border-color:var(--accent);background:var(--soft)}
-.button[aria-disabled="true"],.button[aria-disabled="true"]:hover{color:var(--muted);background:var(--soft);border-color:var(--line);cursor:default}
 .primary{color:white;background:var(--accent);border-color:var(--accent)}
 .primary:hover{background:#07584f}
 .button svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -135,6 +134,7 @@ footer{font-size:14px;color:var(--muted);padding:25px 0}
  .hero-actions{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
  .intro .button{grid-column:span 2;padding:8px 3px;font-size:14px;gap:4px}
  .intro .button:nth-child(4),.intro .button:nth-child(5){grid-column:span 3}
+ .intro .button:nth-child(6){grid-column:1/-1}
  .intro .button:last-child{grid-column:1/-1}
  .taxonomy-grid{grid-template-columns:1fr}
  .distribution{padding:16px 12px}
