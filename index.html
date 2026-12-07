@@ -37,12 +37,16 @@
   <style>
     #top.hero { display:block; padding-top:clamp(24px,3vw,42px); max-width:1160px }
     .intro h1 { font-size:clamp(29px,3.1vw,40px); text-align:center }
-    .intro #video { max-width:720px; margin:clamp(18px,2vw,26px) auto 0 }
+    .paper-header { max-width:920px; margin:clamp(12px,1.5vw,18px) auto 0; text-align:center }
+    .paper-header .paper-title { font-size:clamp(17px,1.5vw,20px); font-weight:650; line-height:1.35; letter-spacing:-.012em; text-wrap:balance }
+    .paper-header .authors { margin-top:7px; color:var(--muted); font-size:clamp(14px,1.2vw,16px); line-height:1.5; text-wrap:pretty }
+    .paper-header .authors span { white-space:nowrap }
+    .intro #video { max-width:720px; margin:clamp(22px,2.4vw,32px) auto 0 }
     .intro .dek { margin-top:24px }
     .intro > p { max-width:76ch; margin-inline:auto }
     .intro .hero-actions { max-width:100%; justify-content:center }
     @media(max-width:640px) {
-      .intro h1 { text-align:left }
+      .intro h1, .paper-header { text-align:left }
     }
     .footer-grid { flex-wrap:wrap }
   </style>
@@ -69,6 +73,10 @@
     <div class="hero wrap" id="top">
     <div class="intro">
     <h1>How well do visuomotor policies work alongside people?</h1>
+    <header class="paper-header">
+      <p class="paper-title">Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models</p>
+      <p class="authors"><span>Amanuel Ergogo,</span> <span>Grant Henderson,</span> <span>Miguel Mateo Osorio Vela,</span> <span>Vidhi Mudaliar,</span> <span>Zhao Han</span></p>
+    </header>
     <figure class="card video-card" id="video">
       <a href="assets/study-video.mp4" aria-label="Watch the full study video (5 minutes, 11 seconds)" style="display:block">
         <picture>
