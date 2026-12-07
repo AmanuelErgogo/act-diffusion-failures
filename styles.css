@@ -133,8 +133,6 @@ footer{font-size:14px;color:var(--muted);padding:25px 0}
  .hero{padding-top:30px}
  .hero-actions{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
  .intro .button{grid-column:span 2;padding:8px 3px;font-size:14px;gap:4px}
- .intro .button:nth-child(4),.intro .button:nth-child(5){grid-column:span 3}
- .intro .button:nth-child(6){grid-column:1/-1}
  .intro .button:last-child{grid-column:1/-1}
  .taxonomy-grid{grid-template-columns:1fr}
  .distribution{padding:16px 12px}
