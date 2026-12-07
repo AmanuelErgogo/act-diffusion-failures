@@ -44,7 +44,6 @@ h3{font-size:22px}
 .hypothesis-card .hypothesis-label{display:inline-block;margin:0 0 12px;padding:4px 9px;border-radius:999px;background:var(--accent);color:white;font-size:14px;font-weight:750;line-height:1.2}
 .hypothesis-card h3{margin-bottom:9px;font-size:21px}
 .hypothesis-card p{margin:0;font-size:16px}
-.hypotheses-note{max-width:76ch;margin:22px auto 0;padding:18px 20px;border-left:3px solid var(--accent);background:white}
 .outcomes,.taxonomy-grid,.implications{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .outcome h3{font-size:26px}
 .verdict,.tax-card strong,.text-link,summary{color:var(--accent);font-weight:650;font-size:16px}
@@ -119,7 +118,6 @@ footer{font-size:14px;color:var(--muted);padding:25px 0}
  .hero,.outcomes,.split{max-width:740px;margin-inline:auto}
  .outcomes{gap:36px}
  .hypothesis-grid{grid-template-columns:1fr;max-width:740px;margin-inline:auto}
- .hypotheses-note{max-width:740px}
  .taxonomy-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:30px}
  .implications h3{min-height:auto}
  .hero-actions{max-width:520px}
