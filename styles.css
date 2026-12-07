@@ -92,7 +92,7 @@ dialog button{border:1px solid var(--line);background:white;border-radius:6px;wi
 cite{display:block;font:15px system-ui;color:var(--muted);margin-top:8px}
 .implications article{padding:24px;border-radius:9px}
 .implications h3{min-height:2.32em}
-.codebook-shot{padding:12px;border:1px solid var(--line);border-radius:10px}
+.resources-copy{max-width:76ch}
 #resources h3{margin-top:24px;font-size:20px}
 #resources .primary{margin-top:20px}
 .more{gap:10px 18px;font-size:15px}
